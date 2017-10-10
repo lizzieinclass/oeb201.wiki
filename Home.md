@@ -1,6 +1,8 @@
 # Welcome to the oeb201 wiki!
 
 ## Helpful links on learning git
+[Installing git](https://git-scm.com/downloads) and [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git), but do check if you have git installed first, just type `git --version` from terminal or the equivalent.
+
 [Software Carpentry](http://swcarpentry.github.io/git-novice/) ... if you use RStudio, check out [the special page on using git through RStudio](http://swcarpentry.github.io/git-novice/14-supplemental-rstudio/)
 
 [Interactive terminal-based walk-through](https://try.github.io/levels/1/challenges/1)
