@@ -8,3 +8,5 @@
 [Interactive terminal-based walk-through](https://try.github.io/levels/1/challenges/1)
 
 A common issue people have is with SSH keys, check out [this page](https://help.github.com/articles/connecting-to-github-with-ssh/) and in particular the parts on 'checking for existing SSH keys' and 'generating new SSH keys ...'
+
+Consider a GUI, I recommend [this one](https://desktop.github.com/), but there are many, [see here](https://git-scm.com/download/gui/windows)
